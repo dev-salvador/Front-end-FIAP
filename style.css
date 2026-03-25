@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* { 
+    margin: 0%;
+    border: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #141414;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #1f1f1f;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img {
+    width: 100px;
+    border-radius: 100%;
+    padding: 5px;
+}
+
+h1 {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: hsl(0, 0%, 100%)
+}
+
+h2 {
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: hsl(75, 94%, 57%);
+    padding: none;
+}
+
+p {
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color:hsl(0, 0%, 100%);
+    padding: 10px;
+}
+
+.bottoms {
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    transition: background-color 0.5s ease;
+}
+
+.git:hover {
+    background-color: hsl(75, 94%, 57%);    
+}
+
+.dribbble:hover {
+    background-color: hsl(75, 94%, 57%);    
+}
+
+.Linked:hover {
+    background-color: hsl(75, 94%, 57%);    
+}
+
+.inst:hover {
+    background-color: hsl(75, 94%, 57%);    
+}
+
+.x:hover {
+    background-color: hsl(75, 94%, 57%);    
+}
+
+.bottoms-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    background-color: hsl(0, 0%, 20%);
+    width: 281px;
+    height: 40px;
+    border-radius: 8px;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    color:hsl(0, 0%, 100%);
+}
